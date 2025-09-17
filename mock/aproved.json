@@ -1,0 +1,8 @@
+{
+	"Records": [
+		{
+			"messageId": "1",
+			"body": "{ \"id\": \"92270649-12cb-4278-991e-b032f870cbdc\", \"type\": \"MICROCREDIT\", \"amount\": 40000000, \"term\": 24, \"interestRate\": \"0.0208333333333\", \"baseSalary\": 8500000, \"activeApplications\": [ { \"amount\": 1500000, \"term\": 12, \"interestRate\": \"0.016666666667\" } ] }"
+		}
+	]
+}

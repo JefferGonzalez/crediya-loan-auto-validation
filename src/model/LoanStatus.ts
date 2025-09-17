@@ -1,0 +1,5 @@
+export enum LoanStatus {
+  MANUAL_REVIEW = 'MANUAL REVIEW',
+  APPROVED = 'APPROVED',
+  REJECTED = 'REJECTED'
+}

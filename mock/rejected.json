@@ -1,0 +1,8 @@
+{
+	"Records": [
+		{
+			"messageId": "2",
+			"body": "{ \"id\": \"83d03329-51b9-4605-8d9b-99a0d1c62d10\", \"type\": \"PERSONAL LOAN\", \"amount\": 90000000, \"term\": 48, \"interestRate\": \"0.015416666667\", \"baseSalary\": 6500000, \"activeApplications\": [] }"
+		}
+	]
+}

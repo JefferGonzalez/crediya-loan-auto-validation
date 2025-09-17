@@ -1,0 +1,25 @@
+service: LoanAutoValidation
+
+plugins:
+  - serverless-dotenv-plugin
+  - serverless-offline
+
+useDotenv: true
+
+provider:
+  name: aws
+  runtime: nodejs22.x
+  architecture: arm64
+
+functions:
+  LoanAutoValidation:
+    handler: dist/index.handler
+    name: LoanAutoValidation
+    role: ${env:ARN_ROLE}
+    environment:
+      RESPONSE_QUEUE_URL: ${env:RESPONSE_QUEUE_URL}
+    events:
+      - sqs: ${env:ARN_SQS_QUEUE}
+      - http:
+          path: /api/v1/calculate-debt-capacity
+          method: POST

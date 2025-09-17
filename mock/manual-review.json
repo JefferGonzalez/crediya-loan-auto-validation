@@ -1,0 +1,8 @@
+{
+	"Records": [
+		{
+			"messageId": "3",
+			"body": "{ \"id\": \"417a3b85-293a-4f41-a015-c572be891870\", \"type\": \"AUTO LOAN\", \"amount\": 164000000, \"term\": 84, \"interestRate\": \"0.011666666667\", \"baseSalary\": 9000000, \"activeApplications\": [] }"
+		}
+	]
+}
